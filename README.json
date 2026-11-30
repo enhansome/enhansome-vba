@@ -687,7 +687,7 @@
                 "open_issues": 20,
                 "owner": "Beakerboy",
                 "repo": "VBA-SQL-Library",
-                "stars": 90,
+                "stars": 89,
                 "topics": [
                   "library",
                   "sql",
@@ -1559,7 +1559,7 @@
                 "id": 472831091,
                 "language": "VBA",
                 "license": "MIT",
-                "last_commit": "2026-11-24T23:12:23Z",
+                "last_commit": "2026-11-29T23:01:56Z",
                 "open_issues": 4,
                 "owner": "GCuser99",
                 "repo": "SeleniumVBA",
@@ -2083,7 +2083,7 @@
                 "id": 407969725,
                 "language": "Visual Basic 6.0",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-02T18:31:28Z",
+                "last_commit": "2026-11-29T10:05:20Z",
                 "open_issues": 0,
                 "owner": "M2000Interpreter",
                 "repo": "Environment",
@@ -2119,7 +2119,7 @@
             "open_issues": 525,
             "owner": "decalage2",
             "repo": "oletools",
-            "stars": 3461,
+            "stars": 3462,
             "topics": [
               "compound",
               "forensics",
@@ -2369,7 +2369,7 @@
                 "open_issues": 4,
                 "owner": "jeffpar",
                 "repo": "kbarchive",
-                "stars": 413,
+                "stars": 414,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:00:44.087Z"
@@ -2384,7 +2384,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T02:53:40.284Z",
+    "last_updated": "2026-11-30T03:13:35.339Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome VBA/VB6 frameworks, libraries, software and resources",
@@ -2396,7 +2396,7 @@
       "open_issues": 4,
       "owner": "sancarn",
       "repo": "awesome-vba",
-      "stars": 653,
+      "stars": 652,
       "topics": [
         "awesome",
         "awesome-list",
